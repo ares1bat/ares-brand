@@ -1,0 +1,25 @@
+name: "📚 Зміст або джерело · Content fix"
+description: Неточність, застарілі дані або відсутнє джерело · Inaccurate or outdated content
+labels: ["content"]
+body:
+  - type: markdown
+    attributes:
+      value: "Кожен факт — з посиланням на офіційне джерело. · Every fact needs an official source."
+  - type: input
+    id: where
+    attributes:
+      label: Де · Where
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Що виправити · What to fix
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Джерело · Source (URL)
+    validations:
+      required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "🔒 Вразливість або витік · Security / OPSEC leak"
+    url: mailto:ares.1bat@gmail.com?subject=%5BSECURITY%5D
+    about: Повідомляйте приватно, не в публічному issue · Report privately
+  - name: "💬 Telegram @Ares160ombr"
+    url: https://t.me/Ares160ombr
+    about: Питання щодо проєкту · Questions about the project

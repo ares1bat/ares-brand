@@ -1,0 +1,25 @@
+name: "🐞 Помилка · Bug"
+description: Щось працює не так у сайті чи застосунку · Something is broken
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "⚠️ **OPSEC:** не додавайте позицій, координат, позивних, облич і персональних даних. · No positions, coordinates, callsigns, faces or personal data."
+  - type: input
+    id: where
+    attributes:
+      label: Де · Where
+      description: Сторінка, розділ застосунку або файл
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Що сталося · What happened
+      description: Кроки, очікуваний і фактичний результат
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Пристрій / браузер / версія · Device / browser / version

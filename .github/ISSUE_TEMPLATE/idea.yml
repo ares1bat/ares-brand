@@ -1,0 +1,19 @@
+name: "💡 Ідея · Feature idea"
+description: Запропонувати нову можливість · Suggest an improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Яку проблему вирішує · Problem
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Пропоноване рішення · Proposed solution
+  - type: dropdown
+    id: product
+    attributes:
+      label: Продукт · Product
+      options: ["Сайт · Site", "Застосунок · App", "База знань · Docs", "Бренд · Brand", "Інше · Other"]
